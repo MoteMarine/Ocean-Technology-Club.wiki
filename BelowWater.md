@@ -13,3 +13,7 @@ In the `Tools' drop down we need select the appropriate options for our chip.
 
 Now hit the upload button (checkmark), and you're done!
 
+## Testing
+
+Once the code is uploaded you may want to test the sensor to check that your wiring is correct. With the FTDI cable still plugged in open up the `Serial Monitor`. As of writing this, you can find the open button, a magnifying glass, in the top right of the IDE window.  
+
