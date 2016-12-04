@@ -1,13 +1,13 @@
-*[[Intro]]
-** [[About Mote OT Club]]
+**[[Intro]]**
+* [[About Mote OT Club]]
 
-* [[Getting Started!]]
-* Components
-** [[BelowWater]]
-** [[AboveWater]] 
-** [[ClientConnect]]
+**[[Getting Started!]]**
+**Components**
+* [[BelowWater]]
+* [[AboveWater]] 
+* [[ClientConnect]]
 
-* Extra Help
-** [[FAQ]]
-** [[Common Pitfalls]]
-** [[Additional Resources]]
+**Extra Help**
+* [[FAQ]]
+* [[Common Pitfalls]]
+* [[Additional Resources]]
