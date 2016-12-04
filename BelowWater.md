@@ -15,5 +15,10 @@ Now hit the upload button (checkmark), and you're done!
 
 ## Testing
 
-Once the code is uploaded you may want to test the sensor to check that your wiring is correct. With the FTDI cable still plugged in open up the `Serial Monitor`. As of writing this, you can find the open button, a magnifying glass, in the top right of the IDE window.  
+Once the code is uploaded you may want to test the sensor to check that your wiring is correct. With the FTDI cable still plugged in open up the `Serial Monitor`. As of writing this, you can find the open button, a magnifying glass, in the top right of the IDE window. 
 
+When the new window pops up make sure that the baud rate is set to 9600.
+
+In the text entry bar we'll need to send the Arduino a message telling it to measure the temperature. Every command is of the form "t" + integer + "z". The "t" character tells the Arduino we want to measure the temperature, the integer declares how many readings we want it to average before returning, and the "z" ends the message. 
+
+If all is well a measure of current temperature in Celsius should be printed to the screen.
