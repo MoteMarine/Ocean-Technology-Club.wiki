@@ -1,7 +1,7 @@
-**[[Intro]]**
+**Getting Started**
+* [[Intro]]
 * [[About Mote OT Club]]
-
-**[[Getting Started!]]**
+* [[Getting Started!]]
 
 **Components**
 * [[BelowWater]]
