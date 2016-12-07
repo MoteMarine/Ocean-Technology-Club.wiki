@@ -3,7 +3,15 @@
 * [[About Mote OT Club]]
 * [[Getting Started!]]
 
-**Components**
+**Hardware Components**
+* [[BelowWater Hardware]]
+* [[Sensor Hardware]]
+* [[AboveWater Hardware]] 
+* [[DeadOn Hardware]] 
+* [[SD Hardware]] 
+* [[Huzzah Hardware]]
+
+**Software Components**
 * [[BelowWater]]
 * [[AboveWater]] 
 * [[ClientConnect]]
