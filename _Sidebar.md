@@ -1,6 +1,6 @@
 **Getting Started**
 * [[Intro]]
-* [[About Mote OT Club]]
+* [[About Us]]
 * [[Setting Up]]
 
 **Hardware Components**
