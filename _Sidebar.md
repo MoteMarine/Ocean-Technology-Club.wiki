@@ -1,7 +1,7 @@
 **Getting Started**
 * [[Intro]]
 * [[About Mote OT Club]]
-* [[Getting Started!]]
+* [[Setting Up]]
 
 **Hardware Components**
 * [[BelowWater Hardware]]
