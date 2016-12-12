@@ -7,8 +7,7 @@
 * [[BelowWater Hardware]]
 * [[Sensor Hardware]]
 * [[AboveWater Hardware]] 
-* [[DeadOn Hardware]] 
-* [[Huzzah Hardware]]
+* [[ClientConnect Hardware]]
 
 **Software Components**
 * [[BelowWater]]
