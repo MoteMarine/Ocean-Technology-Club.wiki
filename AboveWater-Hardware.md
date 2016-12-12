@@ -15,11 +15,11 @@ diagram to connect the two components. Try to use the same color jumper cables i
 will make trouble shooting much easier.
 
 ```
-Blue - (Arduino) -> (DeadOn)
-Orange - (Arduino) -> (DeadOn)
-White - (Arduino) -> (DeadOn)
-Green - (Arduino) -> (DeadOn)
-Black - Ground(-) -> (DeadOn)
-Red - Power(+) -> (DeadOn)
-Black - Ground(-) -> (DeadOn)
+Blue - 12 (Arduino) -> MISO (DeadOn)
+Yellow - 8 (Arduino) -> MOSI (DeadOn)
+White - 11 (Arduino) -> SS (DeadOn)
+Green - 13 (Arduino) -> SCLK (DeadOn)
+Black - Ground (-) -> INT (DeadOn)
+Red - Power (+) -> VCC (DeadOn)
+Black - Ground (-) -> GND (DeadOn)
 ```
