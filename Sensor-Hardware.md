@@ -2,6 +2,75 @@
 
 ![Diagram](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/BelowDiagram_bb.png)
 
+```
+The wiring portion of the under-water temperature sensor build requires
+Arduino Pro Mini (Programmed with the “belowWater” code)
+MCP9808 Breakout
+Green LED
+220 Ohm Resistor
+Washer with 1.5 in diameter
+24 gauge wire, in colors red, black, green, yellow, and white
+6-pin-length of right-angle header
+Heat shrink tubing
+The tools you will need include:
+Soldering iron and solder
+Heat gun
+Wire cutters
+Wire strippers
+Needle-nose pliers
+```
+
+Solder the right angle header on the Arduino Pro Mini.
+
+Cut 5 inch lengths from the red, black, green, and yellow wire.
+
+Strip about a quarter inch of the insulation off each end and twist the exposed
+wire gently to ensure they’re bundled together.
+
+Tin each end of the wires using the soldering iron and the solder; check under a
+light and magnifying lens to ensure that the wire tip was tinned correctly.
+
+Before you solder the wires in place, bundle them together and place them through
+the washer, so that one end will be attached to the sensor, the washer is in the
+middle, and the other end will be attached to the Arduino.
+
+Place the end of a wire through its designated hole, through the back of the
+device, and solder the wire in place. Check your solder joint for proper flow.
+
+On the Arduino: the black wire will go into Gnd, the red wire will go into Vcc,
+the green wire will go in to A5, and the yellow wire will go in to A4.
+On the MCP9808: the black wire goes into Gnd, the red wire goes into Vdd,
+the green wire goes into SCL, and the yellow wire will go in to SDA.
+Cut 4 inch lengths of the black and white wire, and strip a half inch
+of insulation off one end and a quarter inch off the other end of both.
+Tin both sides of the wire and check that the tinning worked well.
+On the half inch side of each wire, create a J-hook.
+Retrieve your LED and trim the leads to be half an inch long.
+Create a J-hook on both leads.
+
+Cut the leads of the resistor so each is half an inch long,
+and create a J-hook on each lead of the resistor.
+
+Hook the end of the resistor to the hook on the end of a lead of
+the LED (it doesn’t matter which one) and close the hooks so they’re secure.
+Hook the end of the black wire to the negative end of the LED, and the white
+wire to the positive end. Whichever end you put the resistor on,
+the wire will be hooked to the resistor, not the actual LED. Close the hooks.
+Solder over each joint, and check each for proper flow.
+Cut proper lengths of thin heat-shrink to place over each joint.
+Shrink the tubing over the wire with the heat gun.
+
+
+
+Solder the quarter inch end of the wire to its respective hole in the Arduino, and check each joint.
+The black wire (negative) goes to the other ground and the white wire (positive) goes to digital IO pin 10.
+Cut all excess metal from each solder joint and check again that each joint is correct.
+Take the large piece of heat shrink and cut it so it fits over the Arduino.
+Arrange the wires so that the temperature sensor wires are pointing down,
+and the LED wires and the header are going up.
+
+Heat-shrink the tubing over the Arduino, making sure that the headers are
+still exposed so that it can be connected.
 
 ### Enclosure Construction
 
