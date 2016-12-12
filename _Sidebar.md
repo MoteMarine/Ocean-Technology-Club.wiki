@@ -13,7 +13,6 @@
 * [[BelowWater]]
 * [[AboveWater]] 
 * [[ClientConnect]]
-* [[Configuration]]
 
 **Extra Help**
 * [[FAQ]]
