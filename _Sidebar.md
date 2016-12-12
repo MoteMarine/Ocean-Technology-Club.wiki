@@ -6,7 +6,6 @@
 **Hardware Components**
 * [[Hardware Overview]]
 * [[BelowWater Hardware]]
-* [[Sensor Hardware]]
 * [[AboveWater Hardware]] 
 * [[ClientConnect Hardware]]
 
