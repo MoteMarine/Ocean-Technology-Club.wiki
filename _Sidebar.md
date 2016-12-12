@@ -8,7 +8,6 @@
 * [[Sensor Hardware]]
 * [[AboveWater Hardware]] 
 * [[DeadOn Hardware]] 
-* [[SD Hardware]] 
 * [[Huzzah Hardware]]
 
 **Software Components**
