@@ -1,3 +1,3 @@
 ### Wiring
 
-![Below](https://github.com/MoteMarine/Ocean-Technology-Club/blob/above/docs/images/diagrams/BelowDiagram.png)
+https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/BelowDiagram_bb.png
