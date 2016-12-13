@@ -2,9 +2,9 @@
 
 ![Diagram](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/BelowDiagram_bb.png)
 
+##### Requires
 ```
-The wiring portion of the under-water temperature sensor build requires
-Arduino Pro Mini (Programmed with the “belowWater” code)
+Arduino Pro Mini
 MCP9808 Breakout
 Green LED
 220 Ohm Resistor
@@ -37,10 +37,22 @@ middle, and the other end will be attached to the Arduino.
 Place the end of a wire through its designated hole, through the back of the
 device, and solder the wire in place. Check your solder joint for proper flow.
 
-On the Arduino: the black wire will go into Gnd, the red wire will go into Vcc,
-the green wire will go in to A5, and the yellow wire will go in to A4.
-On the MCP9808: the black wire goes into Gnd, the red wire goes into Vdd,
-the green wire goes into SCL, and the yellow wire will go in to SDA.
+On the Arduino:
+```
+Black -> Gnd 
+Red -> Vcc
+Green -> A5 
+Yellow -> A4.
+```
+
+On the MCP9808: 
+```
+Black -> Gnd
+Red -> Vdd,
+Green -> SCL, 
+Yellow -> SDA.
+```
+
 Cut 4 inch lengths of the black and white wire, and strip a half inch
 of insulation off one end and a quarter inch off the other end of both.
 Tin both sides of the wire and check that the tinning worked well.
@@ -74,6 +86,8 @@ still exposed so that it can be connected.
 
 ### Enclosure Construction
 
+##### Requires
+
 ```
 1.5 inch diameter copper pipe
 1.5 inch diameter copper cap for the copper pipe
@@ -104,11 +118,10 @@ cable, so that the 4 wires are exposed.
 Grab 4 crimp connectors and examine them closely.
 
 Strip a section of wire about the length of the wire-containing portion of the connector.
- Twist those to contain them.
+Twist those to contain them.
 
 Crimp the end of the wire inside the connector using the crimpers.
 Do that for each of the 4 wires.
-
 
 Arrange the wires so they are in order from left to right: black, red, green, white.
 With the tab on the connector pointing upwards, stick each connector end into the
@@ -124,7 +137,7 @@ Clean up the holes with the larger drill bit.
 
 Test to make sure that the holes are the correct size for the LED (to the side) and the cable (in the center).
 Feed the Arduino and its cables through the PVC sizing pipe, so the temp sensor is on top of the
- washer, which is on top of the pipe.
+washer, which is on top of the pipe.
 
 Check that the washer is level and then put a ring of hot glue around the perimeter of the washer,
 to secure it and also make it leak proof. You can now remove the PVC.
@@ -153,3 +166,7 @@ Once that has dried, your housing is complete and should be ready to seal up and
 To seal, place a layer of PTFE tape around the pipe, secure the cap, and put a ring of RTV
 sealant around the outside perimeter of the cap. Allow to dry. Place a ring of electrical
 tape around the deal for good measure.
+
+#### Software
+
+Once finished, head to [[BelowWater]] and we can start reading the temperature.
