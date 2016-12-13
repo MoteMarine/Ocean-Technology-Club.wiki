@@ -1,6 +1,6 @@
-### Required Software
+#### Required Software
 
-### Arduino IDE
+#### Arduino IDE
 This is the program we'll use to modify and upload our programs. The IDE also makes it possible to connect to the board via FTDI cable and view serial output, which is very helpful for debugging.
 
 First go to [this](https://www.arduino.cc/en/Main/Software) link and download the latest version of the Arduino IDE. As of writing this, the most current version is 1.6.13. If you're using a Mac drag the downloaded application to the `Applications` folder and double click to start it. Go to the Arduino [help](https://www.arduino.cc/en/Guide/HomePage) page for more information or if you're using a different OS.
