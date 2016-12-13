@@ -10,12 +10,12 @@
 * [[Hardware Overview]]
 * [[BelowWater Hardware]]
 * [[AboveWater Hardware]] 
-* [[ClientConnect Hardware]]
+* [[Communicator Hardware]]
 
 **Software Components**
 * [[BelowWater]]
 * [[AboveWater]] 
-* [[ClientConnect]]
+* [[Communicator]]
 
 **Extra Help**
 * [[FAQ]]
