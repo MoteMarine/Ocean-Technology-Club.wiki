@@ -39,19 +39,21 @@ Keep the FTDI cable plugged into the ESP8266. Open the `Serial Monitor` and set 
 
 After a mess of some random characters you should see:
 
-`.....WiFi Connected`
+```
+.....WiFi Connected
+```
 
 and a message that was sent to the server
 
-`
+```
 {
   "System": 
     {
       "ModelNumber": 1,
       "SerialNumber": 1,
       "Location": "Phillippi Creek",
-      "Date": "17:4:16",
-      "Time": "27.80",
+      "Date": "12/9/16",
+      "Time": "17:11:22",
       "GPS": 
         {
           "Lat": 27.27,
@@ -62,8 +64,8 @@ and a message that was sent to the server
   ,
   "Sensors": 
     {
-      "Water_Temperature": 0.00
+      "Water_Temperature": 27.36
     }
   
 }
-`
+```
