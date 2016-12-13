@@ -1,4 +1,3 @@
-### Wiring
 
 The AboveWater Arduino is responsible for gathering all of the relevant data that
 the Huzzah chip needs to construct a JSON message. Thus, this chip needs to
@@ -6,13 +5,15 @@ be connected to, and is responsible for configuring, both the DeadOn RTC and the
 Breakout. This Arduino also has a serial connection to the BelowWater Arduino,
 but that chip handles all configuration on its own.
 
+### DeadOn
+
 First, insert one of the Arduino Pro Mini's into the breadboard according to the following
 diagram. For a better view you can open the appropriate `.fzz` file in the previously downloaded
 application Fritzing.
 
 ![Above](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/AboveDiagram.png)
 
-### DeadOn
+### Wiring
 
 We'll first focus on connecting to the DeadOn RTC and setting it's time. The relevant connections can be seen in the diagram. Try to use the same color jumper cables if possible -- problems are much easier to spot when you have color as a reference.
 
@@ -53,3 +54,18 @@ You should see a line of text printed to the screen representing the current dat
 Mine shows `12/9/16 16:37:43`.
 
 ![Above](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/AboveSdDiagram.png)
+
+### Sd Breakout
+
+Next we'll work on interfacing with our SD card reader. First, with the Arduino from the previous step still inserted add the SD breakout board to the breadboard according to the diagram.
+
+### Wiring
+
+```
+White - 10 (Arduino) -> CS (SD)
+Yellow - 11 (Arduino) -> DI (SD)
+Blue - 12 (Arduino) -> DO (SD)
+Green - 13 (Arduino) -> CLK (SD)
+Black - Ground (-) -> GND (SD)
+Red - Power (+) -> 5V (SD)
+```
