@@ -1,3 +1,5 @@
+### Upload
+
 If the external libraries are not yet installed:
 
 ```
@@ -30,3 +32,38 @@ Then put the Huzzah board into bootloader mode by pressing and holding the GPIO 
 The red LED above the GPIO button should remain dimly lit if the chip successfully entered the boot loader mode.
 
 Press the upload button, and wait for the upload process to complete.  
+
+### Testing
+
+Keep the FTDI cable plugged into the ESP8266. Open the `Serial Monitor` and set the baud rate to `115200`.
+
+After a mess of some random characters you should see:
+
+`.....WiFi Connected`
+
+and a message that was sent to the server
+
+`
+{
+  "System": 
+    {
+      "ModelNumber": 1,
+      "SerialNumber": 1,
+      "Location": "Phillippi Creek",
+      "Date": "17:4:16",
+      "Time": "27.80",
+      "GPS": 
+        {
+          "Lat": 27.27,
+          "Lon": -82.53
+        }
+      
+    }
+  ,
+  "Sensors": 
+    {
+      "Water_Temperature": 0.00
+    }
+  
+}
+`
