@@ -97,4 +97,4 @@ Red - Power (+) -> VCC (Below)
 
 ### Next Steps
 
-We know that our wiring is correct and that everything is configured properly. The next step is to flash the [[AboveWater]] Software.
+We know that our wiring is correct and that everything is configured properly. The next step is to flash the [[AboveWater]] software.
