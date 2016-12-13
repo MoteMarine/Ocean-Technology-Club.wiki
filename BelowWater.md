@@ -33,4 +33,4 @@ If all is well a measure of current temperature in Celsius should be printed to 
 
 #### Next
 
-Once you can see the temperature we're ready to get started with the [[AboveWater]] hardware.
+Once you can see the temperature we're ready to get started with the [[AboveWater Hardware]].
