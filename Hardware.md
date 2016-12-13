@@ -1,4 +1,4 @@
-This is the list of all materials that we'll be using during our Spring 2017 session. If you want to follow the guide exactly then you'll need these components; however, a similar end product could be made with alternatives.
+This is the list of all materials that we'll be using during our Spring 2017 term. If you want to follow the guide exactly then you'll need these components; however, a similar end product could be made with alternatives.
 
 ## Required Materials
 
