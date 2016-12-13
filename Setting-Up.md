@@ -2,7 +2,7 @@ There are many tasks that go into building a temperature sensor, and they can la
 
 Each component that makes up the sensor has at least one hardware task, and every active component, including the ESP8266 and the two Arduinos, has at least one software task.
 
-The two most common hardware tasks are [soldering](https://learn.sparkfun.com/tutorials/how-to-solder---through-hole-soldering) and [wiring](https://learn.sparkfun.com/tutorials/working-with-wire). These are necessary so that boards and sensors are able to pass information back and forth. Other hardware tasks include building the enclosures and setting up our power source.
+The two most common hardware tasks are [soldering](https://learn.sparkfun.com/tutorials/how-to-solder---through-hole-soldering) and [wiring](https://learn.sparkfun.com/tutorials/working-with-wire). These are necessary so that boards and sensors are able to pass information back and forth. Other hardware tasks include building the enclosures and setting up the power source.
 
 Secondly, we have software tasks. Though most of the code has been written for you, we'll need to set the time on the DeadOn RTC, write the configuration file to the SD card, and fine tune the logic to meet our exact needs. We also have to flash each program to its respective board.
 
