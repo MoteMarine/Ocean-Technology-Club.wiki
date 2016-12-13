@@ -9,4 +9,12 @@ Aside from power and ground the Huzzah Esp866 board requires only two other wire
 ```
 Green 14 (Huzzah) -> Rx (Arduino)
 White Rx (Huzzah) -> Tx (Arduino)
+
+Power:
+Ground (-) -> GND
+Power (+) -> V+
 ```
+
+#### Software
+
+After those few connections move on to [[ClientConnect]] software.
