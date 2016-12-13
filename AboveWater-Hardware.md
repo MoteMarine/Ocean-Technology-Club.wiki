@@ -52,4 +52,4 @@ You should see a line of text printed to the screen representing the current dat
 
 Mine shows `12/9/16 16:37:43`.
 
-![Above](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/SDDiagram.png)
+![Above](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/AboveSdDiagram.png)
