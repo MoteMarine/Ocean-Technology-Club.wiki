@@ -69,3 +69,32 @@ Green - 13 (Arduino) -> CLK (SD)
 Black - Ground (-) -> GND (SD)
 Red - Power (+) -> 5V (SD)
 ```
+
+#### Writing Configuration
+
+Open `WriteConfig.ino` in the Arduino IDE. With the FTDI plugged into the AboveWater Arduino and the wiring to the SD card intact press the upload button.
+
+Once the upload is successful, open the `Serial Monitor` and set the baud rate to `9600`.
+
+You should see a string with all of the configuration variables set in the code and no errors.
+
+Mine shows `5,1,1,Phillippi Creek,27.27,-82.53,10`.
+
+### Sensor
+
+The last component connected to the AboveWater Arduino is the BelowWater hardware -- more specifically the Arduino.
+
+![Sensor](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/BelowDiagram.png)
+
+### Wiring
+
+```
+White - 2 (Arduino) -> Tx (Below)
+Green - 3 (Arduino) -> Rx (Below)
+Black - Ground (-) -> GND (Below)
+Red - Power (+) -> VCC (Below)
+```
+
+### Next Steps
+
+We know that our wiring is correct and that everything is configured properly. The next step is to flash the [[AboveWater]] Software.
