@@ -17,7 +17,7 @@ From within your Arduino IDE navagate to `Sketch -> Include Library -> Add .ZIP 
 
 #### MCP9808
 
-Installing the MCP9808 library is very similar.
+Installing the MCP9808 library is very similar process.
 
 Go to this [link](https://github.com/adafruit/Adafruit_MCP9808_Library), and click on the green drop down button `clone or download`. Choose `download zip` and find downloaded file in your downloads page.
 
