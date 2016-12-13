@@ -12,6 +12,8 @@ application Fritzing.
 
 ![Above](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/granular/AboveDiagram.png)
 
+### DeadOn
+
 We'll first focus on connecting to the DeadOn RTC and setting it's time. The relevant connections can be seen in the diagram. Try to use the same color jumper cables if possible -- problems are much easier to spot when you have color as a reference.
 
 ```
@@ -23,3 +25,29 @@ Black - Ground (-) -> INT (DeadOn)
 Red - Power (+) -> VCC (DeadOn)
 Black - Ground (-) -> GND (DeadOn)
 ```
+
+The DeadOn RTC is responsible for keeping time. Though its able to do so on its own after being built, we have to set it with today's date and the current time for a reference point. 
+
+#### Setting the clock
+
+With the FTDI cable plugged into the Arduino that is wired to the DeadOn RTC open the `SetDateTime.ino` file in either the Arduino IDE or editor of your choice.
+
+Edit each of the variables with the integer representation of their respective values.
+
+Once we've inputted the proper date and have the file open in the Arduino IDE select the following options under the `Tools` menu:
+
+- Board: "Arduino Pro or Pro Mini".
+- Processor: "ATmega328 (5V, 16MHz)".
+- Port: whichever COM port your cable is plugged into on the computer.
+
+Press the upload button.
+
+#### Checking the time
+
+Now that we've uploaded our code we need to check that the time is correct. Open the `Serial Monitor` and set the baud rate to `115200`. 
+
+Type a single `d` and press enter.
+
+You should see a line of text printed to the screen representing the current date and time.
+
+Mine shows `12/9/16 16:37:43`.
