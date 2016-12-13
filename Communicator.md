@@ -22,6 +22,10 @@ Plug the FTDI to USB cable into the HUZZAH, so that when the HUZZAH is right-sid
 
 Open the ClientConnect file in the Arduino IDE either by selecting it from the menu or copying and pasting your code.
 
+Make sure to find this line:
+`WiFiMulti.addAP("Verizon-791L-00CC", "78d8b2d1");`
+and enter the proper WiFi SSID and password.
+
 Under the "Tools" menu:
 - Board: should be "Adafruit HUZZAH ESP8266"
 - CPU Frequency: is set to 80 MHz, the "Flash size:" is set to 4M (3M SPIFFS), and "Upload speed:" is set to 115200.
@@ -29,7 +33,7 @@ Under the "Tools" menu:
 
 Then put the Huzzah board into bootloader mode by pressing and holding the GPIO button, pressing and releasing the reset button, then releasing the GPIO button.
 
-The red LED above the GPIO button should remain dimly lit if the chip successfully entered the boot loader mode.
+The red LED above the GPIO button should remain dimly lit if the chip successfully entered the bootloader mode.
 
 Press the upload button, and wait for the upload process to complete.  
 
@@ -37,7 +41,7 @@ Press the upload button, and wait for the upload process to complete.
 
 Keep the FTDI cable plugged into the ESP8266. Open the `Serial Monitor` and set the baud rate to `115200`.
 
-After a mess of some random characters you should see:
+After a mess of random characters you should see:
 
 ```
 .....WiFi Connected
