@@ -9,7 +9,8 @@ we need to configure the IDE to interface with the Huzzah ESP8266
 chip.
 
 Open the preferences window from the menu and locate Additional 
-Boards Manager URLs in the text box we need to add http://arduino.esp8266.com/stable/package_esp8266com_index.json.
+Boards Manager URLs in the text box we need to add 
+http://arduino.esp8266.com/stable/package_esp8266com_index.json.
 Next, like the previous installation, access Sketch -> Include 
 Library -> Manage Libraries. Search ESP8266 and install the 
 latest version available.
