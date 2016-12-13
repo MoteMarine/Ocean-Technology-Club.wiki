@@ -8,16 +8,4 @@ Secondly, we have software tasks. Though most of the code has been written for y
 
 When we first start building our sensors most of the wiring will be done using [breadboards](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard) and jumper cables. These will help us get a good understanding about how the sensor works and make it is to fix any mistakes. Connections aren't permanent, so we can always move things around; however, this also means connections can easily come undone on accident. Once everything is set up properly we'll move everything over the solderable breadboard, for a more permanent home, and get the sensor ready for the field.
 
-
-
-### Required Software
-
-* [Arduino IDE](https://www.arduino.cc/en/Main/Software)
-* [Fritzing](http://fritzing.org/download/?donation=0)
-* [Atom Text Editor (Or Equivalent)](https://atom.io)
-
-#### External Libraries
-
-* [Sparkfun DS3234](https://github.com/sparkfun/SparkFun_DS3234_RTC_Arduino_Library)
-* [Adafruit MCP9808](https://github.com/adafruit/Adafruit_MCP9808_Library)
-* [Huzzah Esp8266](https://github.com/esp8266/Arduino)
+Next you'll either need to gather the necessary [[hardware]], or, if that's already done, download and install the required [[software]].
