@@ -1,4 +1,4 @@
-There are many tasks that go into building a temperature sensor, and they can largely be grouped into two categories -- hardware and software. 
+There are many tasks that go into building a temperature sensor, but they can largely be grouped into two categories -- hardware and software. 
 
 Each component that makes up the sensor has at least one hardware task, and every active component, including the ESP8266 and the two Arduinos, has at least one software task.
 
