@@ -2,6 +2,9 @@
 * [[Intro]]
 * [[About Us]]
 * [[Setting Up]]
+* [[Software]]
+* [[Hardware]]
+
 
 **Hardware Components**
 * [[Hardware Overview]]
