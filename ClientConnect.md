@@ -1,6 +1,19 @@
-The ClientConnect program relies on a few external libraries to run properly. First, the `ArduinoJson` library can be installed by accessing `Sketch -> Include Library -> Manage Libraries`. Search `json` and install the latest version available. Second, we need to configure the IDE to interface with the `Huzzah ESP8266` chip.
+If the external libraries are not yet installed:
 
-Open the preferences window from the menu and locate `Additional Boards Manager URLs` in the text box we need to add `http://arduino.esp8266.com/stable/package_esp8266com_index.json`. Next, like the previous installation, access `Sketch -> Include Library -> Manage Libraries`. Search `ESP8266` and install the latest version available.
+```
+The ClientConnect program relies on a few external libraries to
+run properly. First, the ArduinoJson library can be installed
+by accessing Sketch -> Include Library -> Manage Libraries.
+Search json and install the latest version available. Second,
+we need to configure the IDE to interface with the Huzzah ESP8266
+chip.
+
+Open the preferences window from the menu and locate Additional 
+Boards Manager URLs in the text box we need to add http://arduino.esp8266.com/stable/package_esp8266com_index.json.
+Next, like the previous installation, access Sketch -> Include 
+Library -> Manage Libraries. Search ESP8266 and install the 
+latest version available.
+```
 
 Plug the FTDI to USB cable into the HUZZAH, so that when the HUZZAH is right-side-up, the cable has the green wire on the left and the black wire on the right.
 
