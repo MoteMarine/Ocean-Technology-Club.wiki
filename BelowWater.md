@@ -1,4 +1,8 @@
+If you haven't already installed the external libraries:
+
+```
 The BelowWater Arduino's code relies on the external library `Adafruit_MCP9808.h` to interface with the temperature sensor. After opening the Arduino IDE navigate the menu to `Sketch -> Include Library -> Manage Libraries`. Search `mcp9808` and install the latest version available from Adafruit.
+```
 
 With the library installed we can now compile and upload the sketch to the Arduino Pro Mini.
 
@@ -22,3 +26,7 @@ When the new window pops up make sure that the baud rate is set to 9600.
 In the text entry bar we'll need to send the Arduino a message telling it to measure the temperature. Every command is of the form "t" + integer + "z". The "t" character tells the Arduino we want to measure the temperature, the integer declares how many readings we want it to average before returning, and the "z" ends the message. 
 
 If all is well a measure of current temperature in Celsius should be printed to the screen.
+
+#### Next
+
+Once you can see the temperature we're ready to get started with the [[AboveWater]] hardware.
