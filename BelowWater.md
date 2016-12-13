@@ -3,8 +3,8 @@ If you haven't already installed the external libraries:
 ```
 The BelowWater Arduino's code relies on the external library 
 Adafruit_MCP9808.h to interface with the temperature sensor. 
-After opening the Arduino IDE navigate the menu to `Sketch -> 
-Include Library -> Manage Libraries`. Search `mcp9808` and
+After opening the Arduino IDE navigate the menu to Sketch -> 
+Include Library -> Manage Libraries. Search mcp9808 and
 install the latest version available from Adafruit.
 ```
 
