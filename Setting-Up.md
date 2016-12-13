@@ -8,19 +8,7 @@ Secondly, we have software tasks. Though most of the code has been written for y
 
 When we first start building our sensors most of the wiring will be done using [breadboards](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard) and jumper cables. These will help us get a good understanding about how the sensor works and make it is to fix any mistakes. Connections aren't permanent, so we can always move things around; however, this also means connections can easily come undone on accident. Once everything is set up properly we'll move everything over the solderable breadboard, for a more permanent home, and get the sensor ready for the field.
 
-## Required Materials
 
-### Required Hardware
-
-* [Sparkfun DeadOn RTC](https://www.sparkfun.com/products/10160)
-* [Adafruit 5v SD Breakout](https://www.adafruit.com/products/254)
-* [Adafruit Huzzah ESP866](https://www.adafruit.com/products/2471)
-* [2 x Arduino Pro Mini](https://www.adafruit.com/products/2377)
-* [Adafruit MCP9808](https://www.adafruit.com/products/1782)
-* [Sparkfun Large Solderable Breadboard](https://www.sparkfun.com/products/12699)
-* [Large Breadboard](https://www.adafruit.com/products/239)
-* [Jumper Cables](https://www.sparkfun.com/products/10897)
-* [Solid Core Wire](https://www.sparkfun.com/products/11367)
 
 ### Required Software
 
