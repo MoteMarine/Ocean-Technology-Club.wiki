@@ -84,9 +84,9 @@ Take the large piece of heat shrink and cut it so it fits over the Arduino.
 Arrange the wires so that the temperature sensor wires are pointing down,
 and the LED wires and the header are going up.
 
-![](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/led.jpg)
+![](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/ledSolder.jpg)
 
-![Arduino](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/solderArduino.jpg)
+![Arduino](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/arduinoSolder.jpg)
 
 Heat-shrink the tubing over the Arduino, making sure that the headers are
 still exposed so that it can be connected.
