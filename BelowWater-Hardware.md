@@ -20,7 +20,9 @@ Wire strippers
 Needle-nose pliers
 ```
 
-Solder the right angle header on the Arduino Pro Mini.
+![Tools](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/tools.jpg)
+
+Solder straight pins to the header on the Arduino Pro Mini.
 
 Cut 5 inch lengths from the red, black, green, and yellow wire.
 
@@ -52,6 +54,9 @@ Red -> Vdd,
 Green -> SCL, 
 Yellow -> SDA.
 ```
+![washer](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/washer.jpg)
+
+![solder](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/solder.jpg)
 
 Cut 4 inch lengths of the black and white wire, and strip a half inch
 of insulation off one end and a quarter inch off the other end of both.
@@ -72,8 +77,6 @@ Solder over each joint, and check each for proper flow.
 Cut proper lengths of thin heat-shrink to place over each joint.
 Shrink the tubing over the wire with the heat gun.
 
-
-
 Solder the quarter inch end of the wire to its respective hole in the Arduino, and check each joint.
 The black wire (negative) goes to the other ground and the white wire (positive) goes to digital IO pin 10.
 Cut all excess metal from each solder joint and check again that each joint is correct.
@@ -81,8 +84,14 @@ Take the large piece of heat shrink and cut it so it fits over the Arduino.
 Arrange the wires so that the temperature sensor wires are pointing down,
 and the LED wires and the header are going up.
 
+![](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/led.jpg)
+
+![Arduino](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/solderArduino.jpg)
+
 Heat-shrink the tubing over the Arduino, making sure that the headers are
 still exposed so that it can be connected.
+
+![Arduino](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/wiring/enclosure.jpg)
 
 ### Enclosure Construction
 
