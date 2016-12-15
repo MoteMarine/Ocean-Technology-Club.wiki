@@ -121,16 +121,22 @@ PVC pipe for proper washer height
 
 Cut a 4 foot section of the bundle cable.
 
+![wire](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/strip.jpg)
+
 Remove a 1 inch section of the insulation from the outside of one end of the
 cable, so that the 4 wires are exposed.
 
 Grab 4 crimp connectors and examine them closely.
+
+![crimp](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/crimp.jpg)
 
 Strip a section of wire about the length of the wire-containing portion of the connector.
 Twist those to contain them.
 
 Crimp the end of the wire inside the connector using the crimpers.
 Do that for each of the 4 wires.
+
+![insert](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/insert.jpg)
 
 Arrange the wires so they are in order from left to right: black, red, green, white.
 With the tab on the connector pointing upwards, stick each connector end into the
@@ -139,8 +145,12 @@ housing so that the wires are in the middle.
 It should have an empty hole, black, red, green, white, and another empty hole.
 Mark a 4 inch section of the copper pipe and cut that using the pipe cutters. Deburr it.
 
+![cut](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/cut.jpg)
+
 Clean the pipe section with dish soap and water, and thoroughly dry. Set aside.
 Drill two holes in the top of the copper cap, one in the direct center and one to the side of that.
+
+![drill](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/drill.jpg)
 
 Clean up the holes with the larger drill bit.
 
@@ -148,10 +158,14 @@ Test to make sure that the holes are the correct size for the LED (to the side) 
 Feed the Arduino and its cables through the PVC sizing pipe, so the temp sensor is on top of the
 washer, which is on top of the pipe.
 
+![parts](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/parts.jpg)
+
 Check that the washer is level and then put a ring of hot glue around the perimeter of the washer,
 to secure it and also make it leak proof. You can now remove the PVC.
 
 Use hot glue to secure the temperature sensor, level, on the top of the washer.
+
+![glue](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/glue.jpg)
 
 Use hot glue to push the temperature sensor wires to one side, and seal the hole
 in the center. Now, that area should be leak proof. Check to make sure there would
@@ -160,6 +174,8 @@ be no holes between the top of the washer and inside the tube.
 Secure the copper pipe inside a vice, level.
 Pour pre-mixed epoxy in the space above the washer, fully covering the temperature sensor.
 A thick layer should cover the surface of the washer.
+
+![epoxy](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/housing/epoxy.jpg)
 
 This is important because this is what is water-proofing our sensor!
 Allow to cure for 24 hours.
