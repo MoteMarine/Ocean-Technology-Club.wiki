@@ -23,6 +23,12 @@ Go to this [link](https://github.com/adafruit/Adafruit_MCP9808_Library), and cli
 
 From within your Arduino IDE navagate to `Sketch -> Include Library -> Add .ZIP Library`. Navigate to the downloaded folder and select `Choose`.
 
+#### SD
+
+Go to this [link](https://github.com/adafruit/SD), and click on the green drop down button `clone or download`. Choose `download zip` and find downloaded file in your downloads page.
+
+From within your Arduino IDE navagate to `Sketch -> Include Library -> Add .ZIP Library`. Navigate to the downloaded folder and select `Choose`.
+
 #### ESP8266
 
 Open the Preferences window in the Arduino IDE -- `Arduino -> Preferences...`.
@@ -34,6 +40,16 @@ Open the `Boards Manager` from `Tools -> Board -> Boards Manager...` and install
 You can find more information [here](https://github.com/esp8266/Arduino).
 
 #### Arduino JSON
+
+ArduinoJson is available in Arduino's Library Manager. You can automatically install it from there.
+
+Open the `Boards Manager` from `Tools -> Board -> Boards Manager...` and search for ArduinoJSON.
+
+#### Adafruit SD Card
+
+ArduinoJson is available in Arduino's Library Manager. You can automatically install it from there.
+
+Open the `Boards Manager` from `Tools -> Board -> Boards Manager...` and search for ArduinoJSON.
 
 
 ### Optional Software
