@@ -1,0 +1,1 @@
+Once all of the components are programmed and working we'll want to solder them onto the solderable breadboard. This creates a semipermanent build ready for the field.
