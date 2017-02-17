@@ -4,7 +4,11 @@ First solder 1.5 inch lengths of wire to the BelowWater Arduino. See BelowWater 
 
 #### Sensor Half
 
-Drill a small hole in one Formufit table cap large enough to fit the four 20-guage wires connected to the temperature sensor. Sand and clean both of the 1.5 inch and .25 inch cuts of the 1 inch PVC. Mix a small amount of the epoxy. Once the epoxy starts to gel spread it onto the .25 inch and adhere it to the outside of the table cap. Make sure the drill hole sits in the middle of the ring. Insert the wires 
+Drill a small hole in one Formufit table cap large enough to fit the four 20-guage wires connected to the temperature sensor. Sand and clean both of the 1.5 inch and .25 inch cuts of the 1 inch PVC. Mix a small amount of the epoxy. Once the epoxy starts to gel spread it onto the .25 inch and adhere it to the outside of the table cap. Make sure the drill hole sits in the middle of the ring. Insert the wires from the sensor from the outside of the enclosure. The sensor should now sit between the outer ring. 
+
+With the wires now inside the cap, solder them to the female end of the connector we attached to the Arduino.
+
+Add a small bit of putty to cover the hole we drilled from the inside of the cap. This will prevent epoxy from leaking through. Mix another small amount of epoxy. Once it gels, apply it to the underside of the sensor and ensure it's seated fully below the lip of the .25 inch cut. Wait 20-30 minutes while mixing the rest of the epoxy. Finally, continue add epoxy to the inside of the pocket until it reaches the lip of the cut.
 
 #### Connection Half
 
