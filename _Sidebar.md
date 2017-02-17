@@ -12,9 +12,7 @@
 * [[AboveWater Hardware]] 
 * [[Communicator Hardware]]
 * [[Solderable Breadboard]]
-* [[Power Source]]
-* [[Enclosure]]
-
+* [[Sensor Enclosure]]
 
 
 **Software Components**
