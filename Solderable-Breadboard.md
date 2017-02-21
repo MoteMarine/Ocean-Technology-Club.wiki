@@ -1,10 +1,14 @@
-Once all of the components are programmed and working we'll want to solder them onto the solderable breadboard. This creates a semipermanent build ready for the field.
+After we program components and confirm they're working it's time to connect them. We'll want to move on and solder them to the solderable breadboard. In doing so we'll create a semipermanent build ready for the field.
 
-Soldering the components and the wires is exactly like attaching pins to chips, but there are a few important things to consider.
+Soldering components and wires is much like attaching header pins to chips. There are a few important things to consider to keep things moving smoothly.
 
 ### Placement
 
-Following this diagram is any easy way to make sure everything fits on the board; however, it isn't the only configuration that will work. As long as there's space for every component and the wires that connect them the configuration can work.
+For the easiest construction follow the diagram below. I devised this layout to ensure there's room for every component and connection.
+
+It is not the only configuration that will work.
+
+As long as every chip and wire fits on the board it's possible to build a working setup.
 
 The wires *must* be in the same row of holes as the pin they're meant to connect to regardless of the location of the chip.
 
