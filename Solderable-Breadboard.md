@@ -4,13 +4,11 @@ Soldering components and wires is much like attaching header pins to chips. Ther
 
 ### Placement
 
-For the easiest construction follow the diagram below. I devised this layout to ensure there's room for every component and connection.
-
-It is not the only configuration that will work.
+For the easiest construction follow the diagram below. I devised this layout to ensure there's room for every component and connection. **It is not the only configuration that will work.**
 
 As long as every chip and wire fits on the board it's possible to build a working setup.
 
-The wires *must* be in the same row of holes as the pin they're meant to connect to regardless of the location of the chip.
+The wires **must** be in the same row of holes as the pin they're meant to connect to regardless of the location of the chip.
 
 ![Overview](https://github.com/MoteMarine/Ocean-Technology-Club/blob/master/docs/images/diagrams/SensorsDiagram.png)
 
