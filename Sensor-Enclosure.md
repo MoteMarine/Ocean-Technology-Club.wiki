@@ -1,6 +1,6 @@
 ![parts](http://i.imgur.com/mTNxhmJ.jpg)
 
-**Parts List**
+### Parts List
 
 ```
 Two Formufit Table Caps
@@ -14,11 +14,11 @@ Plumber's putty
 Epoxy
 ```
 
-The sensor's enclosure is constructed in two separate parts. The first is the half that houses the MCP9808 temperature sensor, the sensor half. The second includes a cord grip that secures a cable that's run to the surface and connects to the AboveWater board. The BelowWater Arduino connects to both and sits in the middle.
+We'll construct the sensor's enclosure in two separate parts. The first is the half that houses the MCP9808 temperature sensor, the sensor half. We use the second half to connect the sensor to the AboveWater board. This half includes a submersible cord grip that secures the cable that runs to the surface. The BelowWater Arduino connects to both and sits in the middle.
 
 ![hole](http://i.imgur.com/C4me9X4.jpg)
 
-First solder 1.5 inch lengths of wire to the BelowWater Arduino. See BelowWater Hardware for more details. Solder the other ends of these wires to the male end of the four pin connector.
+The first step is to solder 1.5 inch lengths of wire to the BelowWater Arduino. See BelowWater Hardware for more details. Solder the other ends of these wires to the male end of the four pin connector. We'll use this connection to interface with the sensor.
 
 #### Sensor Half
 
