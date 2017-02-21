@@ -14,4 +14,8 @@ The wires **must** be in the same row of holes as the pin they're meant to conne
 
 ### Wire Length
 
-Keep the length of the connection in mind as you cut wire. Eliminating excess wire helps protect against broken connections from snags. When connections are clean it's also much easier to find issues. Planning out connections before soldering can save a lot of headache. For instance, planning for soldering all vertical wires before the horizontal connections is one way to keep your boards clean and your design deliberate. 
+Keep the length of the connection in mind as you cut wire. Eliminating excess wire can prevent the broken, buggy connections created by snags. When connections are clean it's also much easier to find communication issues. 
+
+Planning out connections before soldering can save a lot of headache. Try to visualize how wires will impact each other's path on the board. 
+
+One method is to separate vertical and horizontal connections. Soldering vertical connections before horizontal ones can help keep boards clean and deliberate. It's also possible to make use of both sides of the board if you need more space. 
