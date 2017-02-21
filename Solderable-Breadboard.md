@@ -4,7 +4,7 @@ Soldering the components and the wires is exactly like attaching pins to chips, 
 
 ### Placement
 
-Following this diagram is any easy way to make sure everything fits on the board; however it isn't the only configuration that will work. As long as there's space for every component and the wires that connect them the configuration can work.
+Following this diagram is any easy way to make sure everything fits on the board; however, it isn't the only configuration that will work. As long as there's space for every component and the wires that connect them the configuration can work.
 
 The wires *must* be in the same row of holes as the pin they're meant to connect to regardless of the location of the chip.
 
