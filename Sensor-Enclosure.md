@@ -44,4 +44,4 @@ Starting with a four-wire 20-guage cable, strip the wires on one end. Crimp pins
 
 Fully insert the 1.5 inch cut into one table cap. Friction should keep it in place once it's fully inserted. Fit the o-ring over the lip that is now hanging from the cap. Attach the Arduino to both the cable with the six pin connector and the female connector that's attached to the sensor. Fit the remaining table cap over the lip that hangs from the other. Insert three screws through the holes in each of the wings. Secure and tighten each of the screws with a nut.
 
-[Imgur](http://i.imgur.com/fvxSZXS.jpg)
+![sensor](http://i.imgur.com/fvxSZXS.jpg)
