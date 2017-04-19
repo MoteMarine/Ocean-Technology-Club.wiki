@@ -22,6 +22,5 @@
 * [[Communicator]]
 
 **Extra Help**
-* [[FAQ]]
 * [[Common Pitfalls]]
 * [[Additional Resources]]
